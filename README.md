@@ -10,7 +10,33 @@
 </p>
 
 <p align="center">
-  Android 9+ · 20 種語言 · 不收集任何資料 · <a href="LICENSE.md">PolyForm Noncommercial 1.0.0</a>
+  <img alt="OS" src="https://img.shields.io/badge/OS-Android_9%2B-3DDC84?style=flat-square&logo=android&logoColor=white">
+  <img alt="Language" src="https://img.shields.io/badge/Language-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
+  <img alt="i18n" src="https://img.shields.io/badge/i18n-20_languages-orange?style=flat-square">
+  <a href="LICENSE.md"><img alt="License" src="https://img.shields.io/badge/License-PolyForm--NC_1.0.0-red?style=flat-square"></a>
+  <a href="https://github.com/ArtLife-Software/One_Capture/releases/latest"><img alt="Latest Release" src="https://img.shields.io/github/v/release/ArtLife-Software/One_Capture?style=flat-square&color=blue"></a>
+  <a href="https://github.com/ArtLife-Software/One_Capture/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ArtLife-Software/One_Capture/total?style=flat-square&logo=github"></a>
+
+![正體中文](https://img.shields.io/badge/Locale-%F0%9F%87%B9%F0%9F%87%BC%20%E6%AD%A3%E9%AB%94%E4%B8%AD%E6%96%87-orange?style=flat-square)
+![简体中文](https://img.shields.io/badge/Locale-%F0%9F%87%A8%F0%9F%87%B3%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-red?style=flat-square)
+![日本語](https://img.shields.io/badge/Locale-%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%E8%AA%9E-d62828?style=flat-square)
+![한국어](https://img.shields.io/badge/Locale-%F0%9F%87%B0%F0%9F%87%B7%20%ED%95%9C%EA%B5%AD%EC%96%B4-green?style=flat-square)
+![English](https://img.shields.io/badge/Locale-%F0%9F%87%BA%F0%9F%87%B8%20English-blue?style=flat-square)
+![Español](https://img.shields.io/badge/Locale-%F0%9F%87%AA%F0%9F%87%B8%20Espa%C3%B1ol-yellow?style=flat-square)
+![Français](https://img.shields.io/badge/Locale-%F0%9F%87%AB%F0%9F%87%B7%20Fran%C3%A7ais-0055A4?style=flat-square)
+![Русский](https://img.shields.io/badge/Locale-%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=flat-square)
+![Português (Brasil)](https://img.shields.io/badge/Locale-%F0%9F%87%A7%F0%9F%87%B7%20Portugu%C3%AAs%20%28Brasil%29-009C3B?style=flat-square)
+![Bahasa Indonesia](https://img.shields.io/badge/Locale-%F0%9F%87%AE%F0%9F%87%A9%20Bahasa%20Indonesia-CE1126?style=flat-square)
+![Deutsch](https://img.shields.io/badge/Locale-%F0%9F%87%A9%F0%9F%87%AA%20Deutsch-lightgrey?style=flat-square)
+![Tiếng Việt](https://img.shields.io/badge/Locale-%F0%9F%87%BB%F0%9F%87%B3%20Ti%E1%BA%BFng%20Vi%E1%BB%87t-DA251D?style=flat-square)
+![ไทย](https://img.shields.io/badge/Locale-%F0%9F%87%B9%F0%9F%87%AD%20%E0%B9%84%E0%B8%97%E0%B8%A2-A51931?style=flat-square)
+![Bahasa Melayu](https://img.shields.io/badge/Locale-%F0%9F%87%B2%F0%9F%87%BE%20Bahasa%20Melayu-0032A0?style=flat-square)
+![Filipino](https://img.shields.io/badge/Locale-%F0%9F%87%B5%F0%9F%87%AD%20Filipino-0038A8?style=flat-square)
+![Italiano](https://img.shields.io/badge/Locale-%F0%9F%87%AE%F0%9F%87%B9%20Italiano-008C45?style=flat-square)
+![Türkçe](https://img.shields.io/badge/Locale-%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrk%C3%A7e-E30A17?style=flat-square)
+![Polski](https://img.shields.io/badge/Locale-%F0%9F%87%B5%F0%9F%87%B1%20Polski-DC143C?style=flat-square)
+![हिन्दी](https://img.shields.io/badge/Locale-%F0%9F%87%AE%F0%9F%87%B3%20%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-FF9933?style=flat-square)
+![Українська](https://img.shields.io/badge/Locale-%F0%9F%87%BA%F0%9F%87%A6%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0-0057B7?style=flat-square)
 </p>
 
 ---
