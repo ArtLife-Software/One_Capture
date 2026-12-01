@@ -9,7 +9,7 @@
   A one-tap screenshot button for Android, made for seniors.
 </p>
 
-<p align="center">
+<p align="left">
   <img alt="OS" src="https://img.shields.io/badge/OS-Android_9%2B-3DDC84?style=flat-square&logo=android&logoColor=white">
   <img alt="Language" src="https://img.shields.io/badge/Language-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
   <img alt="i18n" src="https://img.shields.io/badge/i18n-20_languages-orange?style=flat-square">
